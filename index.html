@@ -3,7 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OZNX MUSIC SPECTRUM STUDIO TURBO SMART V2.6 · Sonsuzluk Sürümü · TR/EN - 1920x1080 Müzik Videosu Oluşturucu</title>
+    <title>OZNX Spectrum Studio – Ücretsiz Müzik Video Oluşturucu</title>
+    <meta name="description" content="OZNX Spectrum Studio V2.6 ile müziğinizi ses spektrumu, neon efektler ve kapak görselleriyle YouTube, Shorts ve Reels videolarına dönüştürün. Ücretsiz, TR/EN.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://oznxmusic.github.io/OZNX-Spectrum-Studio/">
+    <meta property="og:title" content="OZNX Spectrum Studio – Ücretsiz Müzik Video Oluşturucu">
+    <meta property="og:description" content="OZNX Spectrum Studio V2.6 ile müziğinizi ses spektrumu, neon efektler ve kapak görselleriyle YouTube, Shorts ve Reels videolarına dönüştürün. Ücretsiz, TR/EN.">
+    <meta property="og:url" content="https://oznxmusic.github.io/OZNX-Spectrum-Studio/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="OZNX Spectrum Studio">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "OZNX Spectrum Studio", "alternateName": "OZNX Music Spectrum Studio Turbo Smart", "url": "https://oznxmusic.github.io/OZNX-Spectrum-Studio/", "description": "OZNX Spectrum Studio V2.6 ile müziğinizi ses spektrumu, neon efektler ve kapak görselleriyle YouTube, Shorts ve Reels videolarına dönüştürün. Ücretsiz, TR/EN.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web browser", "softwareVersion": "2.6", "inLanguage": ["tr", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
     <!-- Tailwind CSS -->
     
     <!-- Google Fonts: Inter & Orbitron -->
@@ -1616,7 +1625,7 @@ SOFTWARE.
           oznxTextNodes.forEach(({node,raw,key}) => { node.nodeValue = lang === 'en' ? raw.replace(key,dict[key]) : raw; });
           document.querySelectorAll("[data-main-tr]").forEach(el=>el.textContent=lang==="en"?el.dataset.mainEn:el.dataset.mainTr);
           document.documentElement.lang = lang;
-          document.title = lang === "en" ? "OZNX MUSIC SPECTRUM STUDIO TURBO SMART V2.6 · Infinity Edition · TR/EN - 1920x1080 Music Video Creator" : "OZNX MUSIC SPECTRUM STUDIO TURBO SMART V2.6 · Sonsuzluk Sürümü · TR/EN - 1920x1080 Müzik Videosu Oluşturucu";
+          document.title = lang === "en" ? "OZNX Spectrum Studio – Free Music Video Creator" : "OZNX Spectrum Studio – Ücretsiz Müzik Video Oluşturucu";
           document.getElementById('langTR').className = 'px-3 py-1.5 rounded-lg text-xs font-bold ' + (lang==='tr'?'bg-red-600 text-white':'text-zinc-400 hover:text-white');
           document.getElementById('langEN').className = 'px-3 py-1.5 rounded-lg text-xs font-bold ' + (lang==='en'?'bg-red-600 text-white':'text-zinc-400 hover:text-white');
           document.getElementById('langTR').setAttribute('aria-pressed',String(lang==='tr'));
